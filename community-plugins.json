@@ -37077,5 +37077,12 @@
     "author": "Sohei Ide",
     "description": "Make bare email addresses and selected links behave like plain text in Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "soheidon/Plain-Links-Tools"
+  },
+  {
+    "id": "schift",
+    "name": "Schift",
+    "author": "Schift",
+    "description": "Sync your vault notes into Schift and search them with wikilink-aware retrieval.",
+    "repo": "schift-io/schift-for-obsidian"
   }
 ]
